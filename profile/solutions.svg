@@ -1,0 +1,37 @@
+<svg fill="none" viewBox="0 0 1230 420" width="1230" height="420" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+      <style>
+        .stage{width:1230px;height:420px;margin:0;overflow:hidden;border-radius:18px 0 0 18px;background:linear-gradient(92deg,#0c1d2d 0%,#102a42 35%,#f7fbff 35.2%,#eef5ff 100%);font-family:Manrope,Avenir Next,Segoe UI,sans-serif;color:#0c1d2d;position:relative}
+        .mesh{position:absolute;inset:0;background:radial-gradient(circle at 18% 25%,rgba(7,100,230,.52),transparent 0,transparent 24%),radial-gradient(circle at 39% 88%,rgba(0,113,123,.38),transparent 0,transparent 18%),radial-gradient(circle at 86% 34%,rgba(255,183,3,.18),transparent 0,transparent 24%)}
+        .left{position:absolute;left:44px;top:44px;width:370px;color:white}
+        .eyebrow{font:800 14px Berkeley Mono,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#7ec4ff}
+        h2{font-size:52px;line-height:.96;letter-spacing:-.06em;margin:18px 0 0;font-weight:900}
+        .copy{font-size:20px;line-height:1.42;color:rgba(255,255,255,.78);margin-top:20px}
+        .cards{position:absolute;right:34px;top:34px;width:700px;height:352px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+        .card{position:relative;overflow:hidden;border-radius:28px;background:rgba(255,255,255,.74);border:1px solid rgba(255,255,255,.9);box-shadow:0 28px 80px rgba(12,29,45,.16),inset 0 1px 0 #fff;padding:22px}
+        .card:before{content:"";position:absolute;inset:auto -20% -30% -20%;height:180px;background:radial-gradient(circle,rgba(7,100,230,.22),transparent 66%);animation:pulse 4s ease-in-out infinite}
+        .num{font:900 13px Berkeley Mono,Consolas,monospace;color:#0764e6;letter-spacing:.15em}
+        h3{position:relative;margin:36px 0 0;font-size:22px;line-height:1.02;letter-spacing:-.05em;font-weight:900}
+        p{position:relative;margin:14px 0 0;font-size:15px;line-height:1.42;color:#46596b}
+        .mini{position:absolute;top:24px;right:24px;width:54px;height:54px;border-radius:18px;background:linear-gradient(145deg,#eaf2ff,#fff);box-shadow:inset 0 1px 0 #fff}
+        .mini:after{content:"";position:absolute;inset:15px;border-radius:50%;background:#0764e6;box-shadow:0 0 0 8px rgba(7,100,230,.12)}
+        .card:nth-child(2) .mini:after{background:#00717b;box-shadow:0 0 0 8px rgba(0,113,123,.14)}
+        .card:nth-child(3) .mini:after{background:#ffb703;box-shadow:0 0 0 8px rgba(255,183,3,.20)}
+        .card:nth-child(2){animation:lift 6s ease-in-out infinite -.8s}.card:nth-child(3){animation:lift 6s ease-in-out infinite -1.6s}.card:nth-child(1){animation:lift 6s ease-in-out infinite}
+        @keyframes pulse{50%{opacity:.42;transform:translateY(-14px)}}@keyframes lift{50%{transform:translateY(-9px)}}
+      </style>
+      <div class="mesh"></div>
+      <section class="left">
+        <div class="eyebrow">AI Solutions</div>
+        <h2>AI automation for core business processes.</h2>
+        <p class="copy">Scalable, secure, and ready for practical use where efficiency gains matter most.</p>
+      </section>
+      <section class="cards">
+        <article class="card"><div class="mini"></div><div class="num">01</div><h3>AI<br />Quote<br />Analysis</h3><p>Compare complex supplier quotes in seconds instead of hours.</p></article>
+        <article class="card"><div class="mini"></div><div class="num">02</div><h3>AI<br />Document<br />Analysis</h3><p>Process contracts, invoices, and unstructured documents automatically.</p></article>
+        <article class="card"><div class="mini"></div><div class="num">03</div><h3>AI<br />Knowledge<br />System</h3><p>Make company knowledge instantly available through search and chat.</p></article>
+      </section>
+    </div>
+  </foreignObject>
+</svg>

@@ -1,0 +1,32 @@
+<svg fill="none" viewBox="0 0 650 420" width="650" height="420" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+      <style>
+        .stage{width:650px;height:420px;margin:0;overflow:hidden;border-radius:18px 0 0 18px;background:#0c1d2d;font-family:Manrope,Avenir Next,Segoe UI,sans-serif;color:#fff;position:relative}
+        .wash{position:absolute;inset:-80px;background:radial-gradient(circle at 25% 22%,rgba(7,100,230,.58),transparent 0,transparent 28%),radial-gradient(circle at 85% 75%,rgba(255,183,3,.24),transparent 0,transparent 20%),radial-gradient(circle at 55% 86%,rgba(0,113,123,.38),transparent 0,transparent 25%);filter:blur(10px);animation:wash 6s ease-in-out infinite alternate}
+        .rings{position:absolute;right:-70px;top:-70px;width:310px;height:310px;border-radius:50%;border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 42px rgba(255,255,255,.04),0 0 0 84px rgba(255,255,255,.025);animation:spin 22s linear infinite}
+        .content{position:relative;z-index:2;padding:36px}
+        .eyebrow{font:900 13px Berkeley Mono,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#8ad7ff}
+        h2{font-size:46px;line-height:.97;letter-spacing:-.06em;margin:13px 0 0;font-weight:900;max-width:400px}
+        p{font-size:16px;line-height:1.42;color:rgba(255,255,255,.78);margin:15px 0 0;max-width:448px}
+        .stack{position:absolute;left:34px;right:34px;bottom:28px;height:122px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+        .tile{position:relative;border-radius:24px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 70px rgba(0,0,0,.22);padding:16px;backdrop-filter:blur(18px);animation:float 5.5s ease-in-out infinite;overflow:hidden}
+        .tile b{display:block;font:900 12px Berkeley Mono,Consolas,monospace;letter-spacing:.14em;color:#ffce5a;text-transform:uppercase;margin-bottom:12px}
+        .tile span{font-size:16px;font-weight:850;letter-spacing:-.03em;line-height:1.08}
+        .t2{animation-delay:-1.2s}.t3{animation-delay:-2.2s}
+        @keyframes wash{to{transform:translate(16px,-10px) scale(1.04)}}@keyframes spin{to{rotate:360deg}}@keyframes float{50%{transform:translateY(-12px) rotate(-1deg)}}
+      </style>
+      <div class="wash"></div><div class="rings"></div>
+      <section class="content">
+        <div class="eyebrow">stark AI Academy</div>
+        <h2>AI skills that move your company forward.</h2>
+        <p>Practical training for mid-sized teams, from first orientation to concrete implementation.</p>
+      </section>
+      <section class="stack">
+        <article class="tile t1"><b>01</b><span>Work with real use cases</span></article>
+        <article class="tile t2"><b>02</b><span>Ready-to-use templates</span></article>
+        <article class="tile t3"><b>03</b><span>Built for SMB reality</span></article>
+      </section>
+    </div>
+  </foreignObject>
+</svg>

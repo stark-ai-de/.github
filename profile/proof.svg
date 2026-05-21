@@ -1,0 +1,38 @@
+<svg fill="none" viewBox="0 0 1230 420" width="1230" height="420" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+      <style>
+        .stage{width:1230px;height:420px;margin:0;overflow:hidden;border-radius:0 18px 18px 0;background:linear-gradient(125deg,#f9fbff,#eef5ff 54%,#ffffff);font-family:Manrope,Avenir Next,Segoe UI,sans-serif;color:#0c1d2d;position:relative}
+        .field{position:absolute;inset:0;background:radial-gradient(circle at 13% 85%,rgba(255,183,3,.20),transparent 0,transparent 22%),radial-gradient(circle at 91% 18%,rgba(7,100,230,.20),transparent 0,transparent 24%),linear-gradient(90deg,rgba(12,29,45,.045) 1px,transparent 1px);background-size:auto,auto,38px 38px}
+        .content{position:relative;z-index:2;padding:36px 44px}
+        .eyebrow{font:900 13px Berkeley Mono,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#0764e6}
+        h2{font-size:54px;line-height:.98;letter-spacing:-.06em;margin:12px 0 0;font-weight:900;max-width:650px}
+        .rail{position:absolute;left:48px;right:48px;bottom:68px;height:6px;border-radius:999px;background:linear-gradient(90deg,#0764e6,#00717b,#ffb703,#0c1d2d);box-shadow:0 14px 36px rgba(7,100,230,.22)}
+        .spark{position:absolute;bottom:62px;left:48px;width:18px;height:18px;border-radius:50%;background:white;border:5px solid #ffb703;box-shadow:0 0 28px #ffb703;animation:spark 5s linear infinite}
+        .step{position:absolute;bottom:102px;width:244px;border-radius:28px;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.92);box-shadow:0 24px 70px rgba(12,29,45,.13);padding:22px}
+        .step b{font:900 12px Berkeley Mono,Consolas,monospace;letter-spacing:.16em;color:#0764e6;text-transform:uppercase}
+        .step span{display:block;margin-top:10px;font-size:23px;font-weight:900;letter-spacing:-.04em;line-height:1.05}
+        .s1{left:48px}.s2{left:332px}.s3{left:616px}.s4{right:48px}
+        .badges{position:absolute;top:46px;right:48px;display:grid;gap:12px;width:330px}
+        .badge{border-radius:999px;background:#0c1d2d;color:#fff;padding:13px 18px;font:850 14px Berkeley Mono,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 18px 42px rgba(12,29,45,.16)}
+        .badge:nth-child(2){background:#0764e6}.badge:nth-child(3){background:#00717b}
+        @keyframes spark{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(1114px);opacity:0}}
+      </style>
+      <div class="field"></div>
+      <section class="content">
+        <div class="eyebrow">Implementation</div>
+        <h2>From idea to running automation.</h2>
+      </section>
+      <section class="badges">
+        <div class="badge">GDPR-compliant by design</div>
+        <div class="badge">Integration over silos</div>
+        <div class="badge">Measurable relief</div>
+      </section>
+      <div class="rail"></div><div class="spark"></div>
+      <article class="step s1"><b>Step 01</b><span>Process analysis</span></article>
+      <article class="step s2"><b>Step 02</b><span>Pilot project</span></article>
+      <article class="step s3"><b>Step 03</b><span>Integration</span></article>
+      <article class="step s4"><b>Step 04</b><span>Scaling</span></article>
+    </div>
+  </foreignObject>
+</svg>
