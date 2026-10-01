@@ -1,31 +1,18 @@
-<div align="center">
-  <a href="https://stark-ai.de/en" rel="noreferrer">
-    <img src="https://stark-ai.de/logo-alternative.svg" width="128" alt="stark AI logo" />
+<p align="center">
+  <a href="https://stark-ai.de/en">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-mobile-logo-static.png">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-dark-logo-static.png">
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-mobile-logo-animated.gif">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-dark-logo-animated.gif">
+      <source srcset="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-light-logo-animated.gif">
+      <img src="https://raw.githubusercontent.com/stark-ai-de/.github/main/profile/assets/workbench/workbench-light-logo-static.png" width="960" alt="stark AI — TODOs in. Ta-das out. Automation, Knowledge and AI Engineering turn tasks, documents and building blocks into useful solutions.">
+    </picture>
   </a>
+</p>
 
-  <a href="https://stark-ai.de/en" rel="noreferrer">
-    <img src="https://github.com/stark-ai-de/.github/blob/main/profile/hero.svg" width="100%" alt="stark AI - AI transformation for mid-sized companies" />
-  </a>
+**Practical AI for your everyday work.** We automate recurring tasks, find answers in your documents and turn ideas into useful tools — from the first pilot to integration and ongoing operation.
 
-  <div>
-    <a href="https://stark-ai.de/en/loesungen" rel="noreferrer">
-      <img src="https://github.com/stark-ai-de/.github/blob/main/profile/solutions.svg" width="64%" alt="AI solutions: quote analysis, document analysis, and knowledge systems" />
-    </a>
-    <a href="https://stark-ai.de/en/rag-architektur" rel="noreferrer">
-      <img src="https://github.com/stark-ai-de/.github/blob/main/profile/rag.svg" width="34%" alt="Enterprise RAG architecture with controlled agent access" />
-    </a>
-  </div>
+**[Explore our solutions](https://stark-ai.de/en/loesungen)** · **[Book a free consultation](https://calendar.app.google/9w27c5UgwTcfhTEj8)**
 
-  <div>
-    <a href="https://stark-ai.de/en/ai-academy" rel="noreferrer">
-      <img src="https://github.com/stark-ai-de/.github/blob/main/profile/academy.svg" width="34%" alt="stark AI Academy for practical AI knowledge transfer" />
-    </a>
-    <a href="https://stark-ai.de/en/fallstudien" rel="noreferrer">
-      <img src="https://github.com/stark-ai-de/.github/blob/main/profile/proof.svg" width="64%" alt="From process problem to production AI agent" />
-    </a>
-  </div>
-
-  <a href="https://calendar.app.google/9w27c5UgwTcfhTEj8" rel="noreferrer">
-    <img src="https://github.com/stark-ai-de/.github/blob/main/profile/process.svg" width="100%" alt="Book a free consultation with stark AI" />
-  </a>
-</div>
+[Academy](https://academy.stark-ai.de/en) · [AI Box](https://box.stark-ai.de/en) · [Open Source](https://github.com/stark-ai-de/agent-skills) · [Contact](mailto:team@stark-ai.de)

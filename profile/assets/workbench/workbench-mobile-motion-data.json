@@ -1,0 +1,52 @@
+{
+  "slug": "workbench-mobile",
+  "theme": "dark",
+  "mobile": true,
+  "width": 480,
+  "height": 560,
+  "background": "#172126",
+  "lanes": [
+    {
+      "index": 0,
+      "fromX": 145,
+      "toX": 357,
+      "y": 199,
+      "phase": 0.0,
+      "scannerY": 192,
+      "scannerTravel": 29,
+      "gatePhase": 0.42452830188679247,
+      "inputColor": "#efb870",
+      "outputColor": "#71dabd",
+      "inputFill": "#302c26",
+      "outputFill": "#254c44"
+    },
+    {
+      "index": 1,
+      "fromX": 145,
+      "toX": 357,
+      "y": 330,
+      "phase": 0.3333333333333333,
+      "scannerY": 323,
+      "scannerTravel": 29,
+      "gatePhase": 0.4716981132075472,
+      "inputColor": "#efb870",
+      "outputColor": "#71dabd",
+      "inputFill": "#302c26",
+      "outputFill": "#254c44"
+    },
+    {
+      "index": 2,
+      "fromX": 145,
+      "toX": 357,
+      "y": 461,
+      "phase": 0.6666666666666666,
+      "scannerY": 454,
+      "scannerTravel": 29,
+      "gatePhase": 0.4056603773584906,
+      "inputColor": "#efb870",
+      "outputColor": "#71dabd",
+      "inputFill": "#302c26",
+      "outputFill": "#254c44"
+    }
+  ]
+}
